@@ -1,0 +1,2 @@
+# Mission Chief Bot
+This Mission Chief Bot is completely free, 0 licenses needed and 0 to pay. Mission Chief Bot has the ability to despatch your units to missions, transport prisoners and patients and keep track of your missions. It can be run 24/7- and it's up to you what you want to do with it.
